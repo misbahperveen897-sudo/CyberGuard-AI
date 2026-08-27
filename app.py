@@ -56,7 +56,7 @@ if prompt:
         try:
 
             response = client.chat.completions.create(
-                model="inclusionai/ling-3.0-tiny:free",
+                model="openrouter/free",
                 messages=[
                     {
                         "role": "system",
