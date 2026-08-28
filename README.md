@@ -3,6 +3,11 @@
 ### AI-Powered Cybersecurity Awareness Assistant
 
 CyberGuard AI is a cybersecurity awareness chatbot that helps users learn about cybersecurity, online safety, phishing, passwords, social engineering, and other security topics.
+## 🌐 Live Demo
+
+Try CyberGuard AI online:
+
+👉 https://cyberguard-ai-jdp4g6egyn7yfarkaubves.streamlit.app/ 
 
 ## 🚀 Features
 
